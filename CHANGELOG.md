@@ -1,5 +1,9 @@
 # What's new
 
+## 0.1.70 (December 2026)
+
+- **Winter wallpaper:** snowflakes now fall only when it is actually snowing (or sleeting). The snowy hills stay all season.
+
 ## 0.1.69 (November 2026)
 
 - **Fixed: signed-in phones lost their connection.** After the phone slept, Home Assistant could reject the app until it
