@@ -1,5 +1,15 @@
 # What's new
 
+## 0.1.72 (December 2026)
+
+- **Alarm on the house:** a small shield over the roof while the alarm is armed; tap it for the alarm.
+- **Tapping the house:** the garage, front door or car glows when you tap it, and a one-time hint shows what you can tap.
+- **"Home Assistant offline"** shows in the header when it can't be reached.
+- **Doorbell picture:** when the doorbell rings, the camera's picture appears on the home screen.
+- **Snow and holidays:** snow settles on the roof after it snows; holiday lights go up in December, lit after dark (with an off switch).
+- **TV glow:** your TV is found automatically, and you can choose which window flickers while it's on.
+- **Setup** shows what your house found in Home Assistant.
+
 ## 0.1.70 (December 2026)
 
 - **Winter wallpaper:** snowflakes now fall only when it is actually snowing (or sleeting). The snowy hills stay all season.
