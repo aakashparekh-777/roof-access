@@ -1,5 +1,17 @@
 # What's new
 
+## 0.1.75 (December 2026)
+
+- **A fresh look (Material 3 Expressive):** colours from your wallpaper everywhere, rounder shapes, buttons and tiles that change shape when pressed or switched on, and springy, fluid motion throughout.
+- **Settings** follow your phone's light or dark mode, with shaped section icons, and pages slide with the back gesture.
+- **Make a widget with AI:** long-press the home screen and describe a widget; Home Assistant's AI (Claude first) designs it from your devices. Change it later by describing the change.
+- **Tap the house to set it up:** in Settings > Your house, tap a garage door, the front door, the lamp, the car, a parcel or a window to choose its device.
+- **On the house:** a garage door left open after dark glows amber, a bar under the car fills while it charges, and whoever gets home appears in their window for a moment.
+- **Tiles** for doors, garages and locks say how long they've been that way ("Locked · 2 h").
+- **Doorbell:** a Talk button opens the Reolink app.
+- **Easier to read:** a faint shade behind the clock over bright wallpapers and snowy days.
+- **Calmer at night:** after bedtime the home screen dims when left alone; touch it to bring it back (Settings > Home).
+
 ## 0.1.72 (December 2026)
 
 - **Alarm on the house:** a small shield over the roof while the alarm is armed; tap it for the alarm.
