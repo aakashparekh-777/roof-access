@@ -1,5 +1,12 @@
 # What's new
 
+## 0.1.78 (December 2026)
+
+- **AI widgets, rebuilt:** each widget gets its own colour, a header icon in a playful shape, and sections laid out as grids, rows or columns.
+- **New widget parts:** big toggle tiles, rings for batteries and percentages, bars, readings with today's graph, sliders, a media card with artwork and play/pause, camera pictures and people.
+- **Always fits:** widgets size themselves to what's in them, so nothing is cut off or left half empty, and names stay readable on small tiles.
+- **Changing a widget with AI** resizes it on the home screen when there's room.
+
 ## 0.1.75 (December 2026)
 
 - **A fresh look (Material 3 Expressive):** colours from your wallpaper everywhere, rounder shapes, buttons and tiles that change shape when pressed or switched on, and springy, fluid motion throughout.
