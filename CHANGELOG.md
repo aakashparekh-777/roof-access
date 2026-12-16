@@ -1,5 +1,12 @@
 # What's new
 
+## 0.1.81 (December 2026)
+
+- **Room widgets:** in Make a widget with AI, pick a room for a ready-made widget straight away, no AI needed: its lights and switches, TV, temperature and camera.
+- **Colour & shape:** long-press an AI widget to choose its colour, icon shape and background yourself.
+- **Older AI widgets** get the new look automatically.
+- **Smarter AI widgets:** quicker, better-aimed device picks, and anything you asked for that the AI left out (like an All off button) is added for you.
+
 ## 0.1.78 (December 2026)
 
 - **AI widgets, rebuilt:** each widget gets its own colour, a header icon in a playful shape, and sections laid out as grids, rows or columns.
