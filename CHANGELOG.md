@@ -1,5 +1,11 @@
 # What's new
 
+## 0.1.83 (December 2026)
+
+- **Widgets apps add themselves:** apps that put their own widget on your home screen, like Claude's made widgets, now work. You'll be asked to add it, and it goes on the page you're looking at.
+- **Live widget previews:** the widget picker shows what a widget really looks like, where the app offers a live preview.
+- **Widget settings:** long-press a widget that has its own settings to open them again.
+
 ## 0.1.81 (December 2026)
 
 - **Room widgets:** in Make a widget with AI, pick a room for a ready-made widget straight away, no AI needed: its lights and switches, TV, temperature and camera.
