@@ -1,5 +1,9 @@
 # What's new
 
+## 0.1.84 (December 2026)
+
+- **Alarm shield fix:** with more than one alarm panel, the shield over the house now follows the one that's armed, so it shows whenever your home is armed.
+
 ## 0.1.83 (December 2026)
 
 - **Widgets apps add themselves:** apps that put their own widget on your home screen, like Claude's made widgets, now work. You'll be asked to add it, and it goes on the page you're looking at.
